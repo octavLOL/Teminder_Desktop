@@ -1,4 +1,10 @@
+
+<img width="1744" height="901" alt="image" src="https://github.com/user-attachments/assets/eae40d26-6ca2-4550-a2b6-7747c809fa2c" />
+
+
+
 # Teminder
+
 
 ## Scopul aplicației
 
